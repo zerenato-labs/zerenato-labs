@@ -1,16 +1,44 @@
-## Hi there 👋
+# Zerenato Labs 🧪
 
-<!--
-**zerenato-labs/zerenato-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m **Jose Renato** — a Power Platform Technical Consultant focused on building
+scalable, automation‑first solutions using Microsoft technologies.
 
-Here are some ideas to get you started:
+**Zerenato Labs** is where I experiment, refine, and share practical patterns that
+bridge low‑code and pro‑code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 What I build
+- Power Apps (Canvas & Model‑driven)
+- Power Automate (advanced orchestration & performance patterns)
+- Dataverse architecture & data modeling
+- Copilot Studio, agents, and AI‑assisted workflows
+- Reusable components, PoCs, and reference implementations
+
+---
+
+## 🧠 Philosophy
+- Low‑code where it accelerates
+- Pro‑code where it matters
+- Automation by default
+- Clarity over cleverness
+
+---
+
+## 🧪 Zerenato Labs projects
+This space contains:
+- Experiments & learning repos
+- Production‑ready patterns
+- Utilities and templates
+- Architecture notes and references
+
+---
+
+## 🛠 Tech stack
+Power Platform · Microsoft 365 · Azure · REST APIs
+
+---
+
+## 🌍 Connect
+- LinkedIn: https://www.linkedin.com/in/jrnovaes
+
